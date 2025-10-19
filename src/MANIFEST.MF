@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Created-By: MikApp
+Main-Class: Bienvenida
+X-COMMENT: Curso basico Java terminado
